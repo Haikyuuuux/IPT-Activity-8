@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.WeatherApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#4A90D9</item>
+        <item name="colorPrimaryVariant">#203A43</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#74B9FF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor">#0F2027</item>
+        <item name="android:navigationBarColor">#0F2027</item>
+        <item name="android:windowBackground">@drawable/gradient_background</item>
+    </style>
+
+</resources>

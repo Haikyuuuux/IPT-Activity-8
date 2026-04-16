@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0F2027"
+        android:pathData="M0,0h108v108H0z"/>
+    <!-- Cloud shape -->
+    <path
+        android:fillColor="#4A90D9"
+        android:pathData="M72,58 a14,14 0 0,0 -12,-14 a18,18 0 0,0 -34,6 a12,12 0 0,0 0,24 h46 a12,12 0 0,0 0,-16z"/>
+    <!-- Sun rays -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M40,32 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:strokeWidth="2"
+        android:pathData="M48,20 L48,16 M48,48 L48,44 M60,24 L63,21 M33,24 L36,21 M64,32 L68,32 M28,32 L32,32"/>
+</vector>
